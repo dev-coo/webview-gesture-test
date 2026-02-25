@@ -1,0 +1,25 @@
+# Flutter
+**/build/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/pubspec.lock
+
+# RN
+**/node_modules/
+**/.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# iOS
+**/ios/Pods/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# macOS
+.DS_Store

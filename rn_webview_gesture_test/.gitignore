@@ -1,0 +1,11 @@
+node_modules/
+.gradle/
+build/
+*.hprof
+local.properties
+.idea/
+*.iml
+ios/Pods/
+ios/build/
+.expo/
+*.jsbundle
